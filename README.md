@@ -7,8 +7,7 @@ and it mirrors the **live system cursor shape**, so it turns into an I-beam over
 text, a pointing hand over links, resize arrows at window edges, and so on. It
 works across **all your displays**.
 
-<!-- TODO: add a demo GIF here -->
-<!-- ![demo](docs/demo.gif) -->
+![demo](docs/demo.gif)
 
 ## Requirements
 
